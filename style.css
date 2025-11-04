@@ -1,0 +1,19 @@
+body{
+    background: #171616;
+background: linear-gradient(177deg, rgba(23, 22, 22, 1) 17%, rgba(80, 80, 89, 1) 58%, rgba(26, 22, 22, 1) 100%);
+}
+.bg{
+    background-image: url(photos/banner.png);
+    background-size: cover;
+    background-position: center center;
+    height: 400px;
+    display: flex;
+  justify-content: center;
+  align-items: center;  
+}
+.weather-card {
+  backdrop-filter: blur(12px);
+  background-color: rgba(40, 40, 40, 0.75) !important;
+  border-radius: 20px;
+  height: 380px;
+}
